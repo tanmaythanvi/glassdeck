@@ -2,6 +2,8 @@
 
 Glassdeck is a music player for Android that plays the files on your device. It never goes online: the app doesn't even ask for the internet permission.
 
+![The song list, the albums, the player and the equalizer](docs/screens.jpg)
+
 ## What it does
 
 - Finds the songs and videos on your device and sorts them by album, artist and folder. The list is kept, so the next start is fast.
